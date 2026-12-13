@@ -1,0 +1,16 @@
+{
+  "measuredTree": "335554476d6594c89586bd00b93d84d1abb401f1",
+  "checkedAt": "2026-12-10T14:39:47.0253692+09:00",
+  "draftTree": "335554476d6594c89586bd00b93d84d1abb401f1",
+  "measuredSha": "eb55742e2c6c298181df02744e24c83094e99a62",
+  "sameTree": true,
+  "draftSha": "cda694dc131c3afbf675a355e064698675732ead",
+  "method": "git ls-remote refs/pull/2380/head and GitHub Git commit tree metadata compared to local ZIP tree hash",
+  "priorDraftSha": "4cbfbe2f306ceca42641734f380bca8337dadb18",
+  "attribution": "ADE-163은 공식 반영을 확인했다. 공식 head와 측정 후보의 Git 트리가 같다. ADE-166의 동일 코드 정확성 판정과 팀 최종 지정을 확인하기 전까지 팀 후보 실측으로 인용한다.",
+  "teamOfficialUpdateRecordedAt": "2026-12-10T14:35:08.468+09:00",
+  "ade166": {
+    "sameCodeVerdictObserved": false,
+    "status": "Todo"
+  }
+}

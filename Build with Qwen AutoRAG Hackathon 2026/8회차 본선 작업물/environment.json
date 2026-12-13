@@ -1,0 +1,204 @@
+{
+  "observedAt": "2026-12-10T14:27:04.4432993+09:00",
+  "os": "Microsoft Windows 11 Home",
+  "build": "26300.9974",
+  "architecture": "X64",
+  "powershell": "7.6.9",
+  "filesystem": {
+    "runTempPath": "C:\\AutoRAG Hackathon\\laptop-20261208-212612\\finals-20261210\\ADE-167-ab-20261210-142614\\tmp",
+    "systemTemp": "NTFS",
+    "work": "NTFS"
+  },
+  "tools": [
+    {
+      "name": "node",
+      "path": "C:\\AutoRAG Hackathon\\laptop-20261208-212612\\bin\\node\\node-v24.22.3-win-x64\\node.exe",
+      "version": "v24.22.3",
+      "sha256": "86fc4785327db5f5c7558dc6156c543b433c313e813a222e088086222ab4afa6"
+    },
+    {
+      "name": "bun",
+      "path": "C:\\AutoRAG Hackathon\\laptop-20261208-212612\\bin\\bun\\bun-windows-x64\\bun.exe",
+      "version": "1.4.5",
+      "sha256": "e06ad0864463c68892ae71a2a64af7eae1585cac5dd9b80bc042f45605587cb1"
+    },
+    {
+      "name": "minsync",
+      "path": "C:\\AutoRAG Hackathon\\laptop-20261208-212612\\bin\\minsync\\minsync.exe",
+      "version": "minsync 0.7.9",
+      "sha256": "a73d64a99e71117994f34a59f527e6fe2d8e0cdafcbe2edc98cd270cc7d4ef39"
+    },
+    {
+      "name": "dupey",
+      "path": "C:\\AutoRAG Hackathon\\laptop-20261208-212612\\tools\\02-team-stock-dupey\\dupey-stock.exe",
+      "version": "dupey 0.3.3",
+      "sha256": "a2f65fd0e4ef95eb00d92344aadde00dd5ca82a1a604b6c5f160faae913bc674"
+    }
+  ],
+  "corpus": {
+    "archiveSHA256": "09bf8fadd5ba3a2c3dca5d04693df95c0430237b44a6e7c945995d5a42ea8b7a",
+    "changes": [
+      {
+        "path": "000-README.md",
+        "beforeSha256": "dd958e3696b7e76c74e5d6e42075d988d8a1a6c17e6aa9cda32c6f90dce57000",
+        "afterSha256": "256172d2b1f7a594f7e042d8ccea1ac8d02ea36ad5158907066825317a0dd395"
+      },
+      {
+        "path": "001-ask-user.md",
+        "beforeSha256": "b94f715012df607d2dce4847a4e0c1266e880118157c963580f7399e4e8b2438",
+        "afterSha256": "8186c48261d770d5c957749f1ec560753f280f2ee7979afcaa6392f6e08a5dfd"
+      },
+      {
+        "path": "002-discord.md",
+        "beforeSha256": "1d0507b22ea1970df0b4e9abc4bd0c2540000c098c2cc33c6d4449c2aa89576f",
+        "afterSha256": "e4cac45433c18f19172a974e2e9843143f684c6a0355ad0ba0bb6406436c77de"
+      },
+      {
+        "path": "003-hermes-plugin.md",
+        "beforeSha256": "c03db87df9be489270c9b3a9115f9707fd8f4445582c10849fda39aeedf3a4b7",
+        "afterSha256": "51cc9048a4d5f2f6354bb792353f0492f2f6e4f4b5e1cc647c978e9979e93316"
+      }
+    ],
+    "count": 67,
+    "sourceCommit": "d477f4dcbff3d9966bf7313258efb15884c23105",
+    "archive": "C:\\AutoRAG Hackathon\\laptop-20261208-212612\\handoff\\02-kits\\autorag-ade160-67-docs-handoff-2026-12-08.zip"
+  },
+  "officialMain": {
+    "sha": "0d0bc519093297e6e5f453921f47d0a58b20dd50",
+    "observedAt": "2026-12-10T13:11:37.0937147+09:00"
+  },
+  "designatedA": {
+    "sha": "0d0bc519093297e6e5f453921f47d0a58b20dd50",
+    "basis": "ADE-164 attachment identifies official baseline 0d0bc519; linked maintainer-authored playbook links exact SHA; fork branch HEAD matched at 13:13:38 KST"
+  },
+  "firstB": {
+    "tree": "e2c710e6bc29e690ecc14fbde22a38e1c3faf3ad",
+    "fork": "https://github.com/kangseok0427/AutoRAG.git",
+    "verifiedAt": "2026-12-10T13:23:40.465967+09:00",
+    "branch": "perf/refresh-stage-inspect-session",
+    "sha": "d7e335f71c23490554c152f5dc6daa02caa25731",
+    "source": "ADE-163 and ADE-164 first public candidate",
+    "releaseBlockingRegression": "Windows injected third inspect unsupported reply + exit 2; parent returned success",
+    "timingEligible": false
+  },
+  "finalB": null,
+  "rehearsal": {
+    "status": "clean detached",
+    "head": "d477f4dcbff3d9966bf7313258efb15884c23105",
+    "repository": "C:\\AutoRAG Hackathon\\laptop-20261208-212612\\stock",
+    "origin": "https://github.com/Marker-Inc-Korea/AutoRAG.git"
+  },
+  "measurement": {
+    "dupeyConfigured": true,
+    "trace": "child_process spawn/spawnSync and stage stdin NDJSON, separate from timing",
+    "duplicateMode": "single-parse native default; no exact-only Dupey flag",
+    "entry": "AutoRAGAgent.refresh(false, options)",
+    "search": "MinSync BM25",
+    "dupeyInvoked": false,
+    "methods": [
+      "parsed",
+      "minsync"
+    ],
+    "checkout": "C:\\AutoRAG Hackathon\\laptop-20261208-212612\\finals-20261210\\ADE-167-20261210-eb55742e\\a",
+    "embedding": "none",
+    "visual": "off",
+    "timing": "Node performance.now immediately around await refresh; search separate",
+    "sparse": "none",
+    "dupeyInvocationScope": "Observed for A trace only; uninstrumented REFRESH rows leave count blank",
+    "lightfind": "Official default attempted; binary missing; separate search used native MinSync BM25",
+    "priorAAReused": true
+  },
+  "answerKey": {
+    "sha256": "1a88e14eb81ce6ae811a9827d2efca51346d88eec4c0a871127e7922516dbdad",
+    "archive": "01 발표와 본선 검증 자료.zip",
+    "scope": "67 inputs / 66 mirrors / qa-base first / qa-copy excluded",
+    "name": "ADE-161 v4",
+    "raw": "raw/answer-key-v4.json"
+  },
+  "draftHead": {
+    "sha": "4cbfbe2f306ceca42641734f380bca8337dadb18",
+    "observedAt": "2026-12-10T14:12:42.3211715+09:00",
+    "ref": "refs/pull/2380/head",
+    "treeEquivalence": "ADE-164 reports same tree as first B",
+    "url": "https://github.com/Marker-Inc-Korea/AutoRAG/pull/2380",
+    "tree": "e2c710e6bc29e690ecc14fbde22a38e1c3faf3ad"
+  },
+  "answerKeyADE166": {
+    "raw": "raw/answer-key-166.json",
+    "archive": "ref/ADE-166-answer-key.xlsx",
+    "candidateVerdict": "pending",
+    "sha256": "d8da33b3791b2d66f4e74c6869b6a86c0b3fccd2836ec4a99ade231d030d777b"
+  },
+  "previousResults": "C:\\AutoRAG Hackathon\\laptop-20261208-212612\\finals-20261210\\ADE-167-20261210",
+  "regressionB": {
+    "sha": "eb55742e2c6c298181df02744e24c83094e99a62",
+    "pull": 3,
+    "remote": "https://github.com/kangseok0427/tetris-autorag-refresh.git",
+    "branch": "fix/mac-inspect-exit-status",
+    "checkout": "C:\\AutoRAG Hackathon\\laptop-20261208-212612\\finals-20261210\\ADE-167-20261210-eb55742e\\snapshot\\AutoRAG-eb55742e",
+    "provenance": "Drive snapshot, local ZIP SHA-256 verified; source has no .git",
+    "checkoutHead": null,
+    "archiveSHA256": "6a905e5b5e4d97ce78bd5ed0b7e4b9d63deb4e16a0046dabd7888f8b734463ed",
+    "gitTreeVerified": true,
+    "prHeadViaGitHubConnector": "eb55742e2c6c298181df02744e24c83094e99a62",
+    "zipVerifiedAt": "2026-12-10T14:07:01.4261631+09:00",
+    "tree": "335554476d6594c89586bd00b93d84d1abb401f1",
+    "treeEvidence": "raw/zip-tree-verification.json",
+    "parent": "4cbfbe2f306ceca42641734f380bca8337dadb18"
+  },
+  "lastGateCheck": {
+    "candidate": "eb55742e2c6c298181df02744e24c83094e99a62",
+    "officialDraftMatchesCandidateTree": false,
+    "ade166": "Todo; answer key only, no same-SHA verdict observed",
+    "ade164": "Linux technical review for candidate; final submission still separate",
+    "checkedAt": "2026-12-10T14:12:42+09:00",
+    "decision": "미확인 (ADE-166 정답표만 확인, 공식 Draft 트리 상이)"
+  },
+  "benchmark": {
+    "teamMergeSha": "86cf30f34033a55ac942327b2ad94ea0068c5bd5",
+    "priorAA": true,
+    "targetPairs": {
+      "fourModified": 5,
+      "unchanged": 5
+    },
+    "priorFolders": [
+      "C:\\AutoRAG Hackathon\\laptop-20261208-212612\\finals-20261210\\ADE-167-20261210",
+      "C:\\AutoRAG Hackathon\\laptop-20261208-212612\\finals-20261210\\ADE-167-20261210-eb55742e"
+    ],
+    "draftObserved": {
+      "tree": "e2c710e6bc29e690ecc14fbde22a38e1c3faf3ad",
+      "at": "2026-12-10T14:26:14.117063+09:00",
+      "sha": "4cbfbe2f306ceca42641734f380bca8337dadb18"
+    },
+    "b": {
+      "source": "Drive ZIP, verified Git tree; local Git HEAD unavailable",
+      "tree": "335554476d6594c89586bd00b93d84d1abb401f1",
+      "checkout": "C:\\AutoRAG Hackathon\\laptop-20261208-212612\\finals-20261210\\ADE-167-20261210-eb55742e\\snapshot\\AutoRAG-eb55742e",
+      "sha": "eb55742e2c6c298181df02744e24c83094e99a62"
+    },
+    "a": {
+      "tree": "d70cb79bee779217ff68122d7e60c0b89812e403",
+      "checkout": "C:\\AutoRAG Hackathon\\laptop-20261208-212612\\finals-20261210\\ADE-167-20261210-eb55742e\\a",
+      "sha": "0d0bc519093297e6e5f453921f47d0a58b20dd50"
+    },
+    "scope": "team candidate parallel measurement under ADE-163",
+    "startKst": "2026-12-10T14:26:14+09:00",
+    "teamMergeTree": "335554476d6594c89586bd00b93d84d1abb401f1"
+  },
+  "publicationCheck": {
+    "measuredTree": "335554476d6594c89586bd00b93d84d1abb401f1",
+    "checkedAt": "2026-12-10T14:39:47.0253692+09:00",
+    "draftTree": "335554476d6594c89586bd00b93d84d1abb401f1",
+    "measuredSha": "eb55742e2c6c298181df02744e24c83094e99a62",
+    "sameTree": true,
+    "draftSha": "cda694dc131c3afbf675a355e064698675732ead",
+    "method": "git ls-remote refs/pull/2380/head and GitHub Git commit tree metadata compared to local ZIP tree hash",
+    "priorDraftSha": "4cbfbe2f306ceca42641734f380bca8337dadb18",
+    "attribution": "ADE-163은 공식 반영을 확인했다. 공식 head와 측정 후보의 Git 트리가 같다. ADE-166의 동일 코드 정확성 판정과 팀 최종 지정을 확인하기 전까지 팀 후보 실측으로 인용한다.",
+    "teamOfficialUpdateRecordedAt": "2026-12-10T14:35:08.468+09:00",
+    "ade166": {
+      "sameCodeVerdictObserved": false,
+      "status": "Todo"
+    }
+  }
+}

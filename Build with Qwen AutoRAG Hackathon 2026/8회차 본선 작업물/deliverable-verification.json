@@ -1,0 +1,17 @@
+{
+  "checkedAt": "2026-12-10T14:41:17.0962106+09:00",
+  "total": 26,
+  "validTimingPairs": 10,
+  "allRankAndExitOK": true,
+  "fourModifiedRows": 12,
+  "priorRowsUntouched": [
+    23,
+    13
+  ],
+  "seedParsedSourceFiles": [
+    66,
+    66
+  ],
+  "seedParsedContentHashMultisetsMatch": true,
+  "differences": 0
+}

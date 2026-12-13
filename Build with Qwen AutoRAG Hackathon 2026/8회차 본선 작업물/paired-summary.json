@@ -1,0 +1,162 @@
+{
+  "unchanged": {
+    "valid_pairs": 5,
+    "excluded": [],
+    "pairs": [
+      {
+        "pairId": "unchanged-01",
+        "order": [
+          "A",
+          "B"
+        ],
+        "runIds": [
+          "unchanged-unchanged-01-1-a-time",
+          "unchanged-unchanged-01-2-b-time"
+        ],
+        "a_ms": 5406.896100000001,
+        "b_ms": 5434.3091,
+        "paired_reduction_pct": -0.5070006801129312
+      },
+      {
+        "pairId": "unchanged-02",
+        "order": [
+          "B",
+          "A"
+        ],
+        "runIds": [
+          "unchanged-unchanged-02-1-b-time",
+          "unchanged-unchanged-02-2-a-time"
+        ],
+        "a_ms": 5263.201099999999,
+        "b_ms": 5363.8746999999985,
+        "paired_reduction_pct": -1.9127826979668168
+      },
+      {
+        "pairId": "unchanged-03",
+        "order": [
+          "A",
+          "B"
+        ],
+        "runIds": [
+          "unchanged-unchanged-03-1-a-time",
+          "unchanged-unchanged-03-2-b-time"
+        ],
+        "a_ms": 5397.341399999999,
+        "b_ms": 5243.354800000001,
+        "paired_reduction_pct": 2.853008334807177
+      },
+      {
+        "pairId": "unchanged-04",
+        "order": [
+          "B",
+          "A"
+        ],
+        "runIds": [
+          "unchanged-unchanged-04-1-b-time",
+          "unchanged-unchanged-04-2-a-time"
+        ],
+        "a_ms": 5582.809300000001,
+        "b_ms": 5406.9271,
+        "paired_reduction_pct": 3.15042464373628
+      },
+      {
+        "pairId": "unchanged-05",
+        "order": [
+          "A",
+          "B"
+        ],
+        "runIds": [
+          "unchanged-unchanged-05-1-a-time",
+          "unchanged-unchanged-05-2-b-time"
+        ],
+        "a_ms": 5526.5669,
+        "b_ms": 5549.180700000001,
+        "paired_reduction_pct": -0.40918350232946593
+      }
+    ],
+    "a_median_ms": 5406.896100000001,
+    "b_median_ms": 5406.9271,
+    "paired_reduction_median_pct": -0.40918350232946593,
+    "b_faster": 2
+  },
+  "four-modified": {
+    "valid_pairs": 5,
+    "excluded": [],
+    "pairs": [
+      {
+        "pairId": "four-modified-01",
+        "order": [
+          "A",
+          "B"
+        ],
+        "runIds": [
+          "four-modified-four-modified-01-1-a-time",
+          "four-modified-four-modified-01-2-b-time"
+        ],
+        "a_ms": 8516.5536,
+        "b_ms": 8692.1866,
+        "paired_reduction_pct": -2.06225438421478
+      },
+      {
+        "pairId": "four-modified-02",
+        "order": [
+          "B",
+          "A"
+        ],
+        "runIds": [
+          "four-modified-four-modified-02-1-b-time",
+          "four-modified-four-modified-02-2-a-time"
+        ],
+        "a_ms": 7604.7968,
+        "b_ms": 8534.974699999999,
+        "paired_reduction_pct": -12.231462910356774
+      },
+      {
+        "pairId": "four-modified-03",
+        "order": [
+          "A",
+          "B"
+        ],
+        "runIds": [
+          "four-modified-four-modified-03-1-a-time",
+          "four-modified-four-modified-03-2-b-time"
+        ],
+        "a_ms": 7568.750400000001,
+        "b_ms": 7501.557999999999,
+        "paired_reduction_pct": 0.8877608118772382
+      },
+      {
+        "pairId": "four-modified-04",
+        "order": [
+          "B",
+          "A"
+        ],
+        "runIds": [
+          "four-modified-four-modified-04-1-b-time",
+          "four-modified-four-modified-04-2-a-time"
+        ],
+        "a_ms": 7571.524000000001,
+        "b_ms": 7437.442899999999,
+        "paired_reduction_pct": 1.770860133310046
+      },
+      {
+        "pairId": "four-modified-05",
+        "order": [
+          "A",
+          "B"
+        ],
+        "runIds": [
+          "four-modified-four-modified-05-1-a-time",
+          "four-modified-four-modified-05-2-b-time"
+        ],
+        "a_ms": 7322.0369,
+        "b_ms": 7462.7553,
+        "paired_reduction_pct": -1.92184773064992
+      }
+    ],
+    "a_median_ms": 7571.524000000001,
+    "b_median_ms": 7501.557999999999,
+    "paired_reduction_median_pct": -1.92184773064992,
+    "b_faster": 2
+  }
+}
