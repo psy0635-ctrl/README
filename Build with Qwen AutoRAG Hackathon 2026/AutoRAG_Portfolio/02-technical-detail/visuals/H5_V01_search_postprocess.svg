@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="350" height="395" viewBox="0 0 350 395" role="img" aria-labelledby="title description">
+<title id="title">개인 검색 후처리 개선 설계 · 비공개 채용 검토본 · 제공 미승인</title>
+<desc id="description">검색 결과에서 같은 문서를 참조하면 한 검색 회차에서 정규화된 줄 목록을 지연 생성해 재사용합니다. 청크마다 인용 위치를 계산해 반환합니다.</desc>
+<g font-family="Malgun Gothic, sans-serif">
+<rect x="0.5" y="0.5" width="349" height="394" rx="10" fill="#ffffff" stroke="#cdd6ea"/>
+<text x="18" y="28" font-size="12" fill="#343c8f" font-weight="700" text-anchor="start">비공개 채용 검토본 · 제공 미승인</text>
+<text x="18" y="58" font-size="21" fill="#202840" font-weight="700" text-anchor="start">검색 후처리 설계</text>
+<text x="18" y="82" font-size="13" fill="#475675" font-weight="400" text-anchor="start">개인 후보 · 한 검색 회차 안에서 재사용</text>
+<rect x="18" y="102" width="314" height="60" rx="6" fill="#f4f7fa" stroke="#cdd6ea"/>
+<text x="32" y="125" font-size="16" fill="#343c8f" font-weight="700" text-anchor="start">검색 결과</text>
+<text x="32" y="146" font-size="13" fill="#202840" font-weight="400" text-anchor="start">여러 청크가 같은 문서를 참조할 수 있음</text>
+<path d="M175,162 L175,174" stroke="#343c8f" stroke-width="1.5" fill="none"/>
+<path d="M171,172 L175,176 L179,172" stroke="#343c8f" stroke-width="1.5" fill="none"/>
+<rect x="18" y="178" width="314" height="60" rx="6" fill="#ebeffb" stroke="#cdd6ea"/>
+<text x="32" y="201" font-size="16" fill="#343c8f" font-weight="700" text-anchor="start">문서별 줄 목록</text>
+<text x="32" y="222" font-size="13" fill="#202840" font-weight="400" text-anchor="start">처음 필요할 때 정규화해 만들고 재사용</text>
+<path d="M175,238 L175,250" stroke="#343c8f" stroke-width="1.5" fill="none"/>
+<path d="M171,248 L175,252 L179,248" stroke="#343c8f" stroke-width="1.5" fill="none"/>
+<rect x="18" y="254" width="314" height="60" rx="6" fill="#f4f7fa" stroke="#cdd6ea"/>
+<text x="32" y="277" font-size="16" fill="#343c8f" font-weight="700" text-anchor="start">청크별 위치 계산</text>
+<text x="32" y="298" font-size="13" fill="#202840" font-weight="400" text-anchor="start">각 결과의 인용 위치를 계산하고 반환</text>
+<path d="M18,332 L332,332" stroke="#cdd6ea" stroke-width="1" fill="none"/>
+<text x="18" y="353" font-size="13" fill="#475675" font-weight="700" text-anchor="start">기준</text>
+<text x="66" y="353" font-size="13" fill="#202840" font-weight="400" text-anchor="start">같은 문서를 참조할 때 목록 반복 생성</text>
+<text x="18" y="378" font-size="13" fill="#343c8f" font-weight="700" text-anchor="start">후보</text>
+<text x="66" y="378" font-size="13" fill="#202840" font-weight="400" text-anchor="start">한 검색의 첫 참조에서 만든 목록 재사용</text>
+</g>
+</svg>
